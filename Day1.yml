@@ -1,0 +1,231 @@
+Intro Javascript
+-----------------
+Father - Berden Eich
+1995      --> develop   -->Browser introduce
+Netscape nav     -->static
+Dynamic    -->   Javascript    -->10 days
+
+mocha   -->  livescript       -->Javascript
+
+java     --     Javascript
+
+Netscape  [Javascript]       -      Internet explorer  - microsoft  [js script]
+
+To standardized    the browser  in 1997  , 2000,2015      - Javascript
+
+----------------------------------------------------------------
+Tools
+-----
+Visual studio code   -  code editor
+
+node js    -  source code    - machine code (0,1)   -  js browser engine   ->execution
+
+
+-------------------------------------------------------------------------
+Variables  -  Its used as a container to store the value
+a=5
+
+-----------------------------------------------------------------
+
+Javascript Introduction
+------------------------
+Tools
+-----
+
+console.log()  - printing statement
+
+Variable  & type of Variable
+----------------------------
+var , let ,const   - type of Variable
+
+camelcase   - batchName
+space, special characters, reserved words , numbers  - not used
+
+syntax:      typeofvar  VariableName = value
+
+Datatypes
+---------
+1.string   =>  "  " / '  ' / ` `
+2.Number   => integer(23,45) /float (56.7)
+3.Boolean  =>true/false
+4.null     =>let a= null;
+5.undefined => let z;
+6.array     =>let a=[45,5.6,"js"]
+7.object    =>let a={name:"ss" ,age:12}
+
+Javascript is  a Dynamic typed language
+typeof(a)
+
+--------------------------------------------------------
+Operators:
+---------
+1.Arithmetic  Operators  =>  +, -, * ,/ , %  ->to store output you need third Variable
+2.Assignmnet Operator    =>  +=, -=, *= ,/= , %=   ->It assign one variable to store output
+3.Relational Operators   =>  > , < ,>= ,<= , == ,!= ->To compare the value ->It returns Boolean
+        [Strictly comparision operator  =>   ===,!== ] 
+4.LOgical operator  =>  And(&&) , Or(||),not(!)
+    And  -> All conditions must be true
+    Or   -> Any one of the condition is true
+    not  -> It reverse the result
+5.Increment / Decrement
+    a++   - post  -[it returns the value frst]
+    ++a   - pre   -[it increment the value frst]
+
+    a--   - post  -[it returns the value frst]
+    --a   - pre   -[it Decrement the value frst]
+
+Type Conversion
+--------------------
+Implicit Conversion  - js itself convert
+Explicit Conversion  - we have to convert the type
+
+Conditional statement
+-----------------------
+#if
+
+if(cond){   --true
+  statement
+}
+
+#if else
+if(cond){    --true
+  statement
+}
+else{      -- condition gets false
+  statement
+}
+
+#if else if   - frst true condition only execute
+if(cond){
+  statement
+}
+else if(cond){
+  statement
+}
+else if(cond){
+  statement
+}
+else{
+  statement
+}
+
+#Nested if
+
+if(cond){     --true
+    if(cond){
+      statement
+    }
+  statement
+}
+else{
+  statement
+}
+
+-----------------------------------------------
+ternary operator:  ?  short hand of if-else
+
+var = (cond)  ?  " True " : " false "
+
+let age=24;
+let result =age>18 ?"Eligible  ": "Not eligible"
+console.log(result);
+
+--------------------------------------------------
+truthy & Falsy Values
+Truthy Values - Except the falsy values 
+Falsy Values
+-------------
+0
+null
+undefined
+false
+Nan
+""
+------------------------------------------
+Nullish coalesching
+----------------------
+ varName = null/undefined  - default value  - in any Datatypes
+var = varName ?? " default value "
+
+------------------------------------------
+Template Literal
+-------------------
+
+console.log(`Batch Num ${varName}`);
+
+-----------------------------------------------
+Looping
+
+//for
+
+//     1           2                4
+for(initialize ; condition ; Increment/Decrement){
+  //   3
+  //statement
+}
+
+for(let i=1  ; i<5  ;i++){
+  console.log(i)
+}
+
+//i=1   1<5   true   1  i++  1+1  i=2
+
+---break  [To stop the loop immediately]
+---continue [To skip the current Iteration]
+
+
+//While - entry check loop
+
+initialize
+while(cond){
+  statement
+  increment/Decrement  - if your not providing increment  -- inifinity
+}
+
+
+//do while - exit check loop
+
+let i=1;
+do{
+  statement
+  increment/Decrement
+
+}
+while(cond);
+
+-----------------------------------------
+Switch case
+------------
+let num=123
+
+Switch(num){
+
+    case 100 :
+        statement;
+        break;
+    case 123 :
+        statement;
+        break;
+    default:
+      statement;
+}
+
+--------------------------------------------------
+String       "  "   '   '  `  `
+------
+Methods & Property
+------------------
+length         -  To find out the length of the string - starts from 1
+toUpperCase()  -  To Capital letter
+toLowerCase()  -  To  small letter
+trim()         -  To remove unwanted space from start and end
+trimStart()    -  To remove unwanted space from start 
+trimEnd()      -  To remove unwanted space from End 
+replace()      -  replace("javascript" ,"js")  - Frst Occurence
+               -  replace(/Javascript/i ,"js")  - Frst Occurence - ignore case
+replaceAll()   -  replaceAll("javascript" ,"js")  - All Occurence
+               -  replaceAll(/Javascript/gi ,"js")  - All Occurence - ignore case
+includes()     -  To find out the string is there or not  - it returns Boolean
+indexOf("a")   -  index position of the string  - first Occurence
+lastIndexOf("a")  -  index position of the string  - last Occurence
+charAt(index)     -  To find out the char of that index
