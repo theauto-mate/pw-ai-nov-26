@@ -229,3 +229,40 @@ includes()     -  To find out the string is there or not  - it returns Boolean
 indexOf("a")   -  index position of the string  - first Occurence
 lastIndexOf("a")  -  index position of the string  - last Occurence
 charAt(index)     -  To find out the char of that index
+subString(1,4)    - particular portion of the string / -ve value consider as 0
+slice(1,4)         - particular portion of the string / accept -ve indexing
+split(" ")         - it convert into array [value,value,value]
+
+--------------------------------------------------------------- 
+Array - To store multiple value with multiple datatypes in single reference
+let a=[23,45.6,"js",true]
+let b=[]
+
+push()      - To add a value last
+unshift()   -  To add a value front
+pop()       - To delete the value last
+shift()     - To delete the value front
+length      - To find out the length of the variable  starts from 1
+include()   - To find out the values is present or not 
+indexOf()   - To find out the index of the value - frst Occurence
+lastIndexOf() - To find out the index of the value - last Occurence
+slice()       - To  cut the particular portion of the array
+join()        -To join the array  - it returns the string
+splice()      - Remove, add , replace the element
+spread operator - ...   to expand the array
+sort()          - for arranging string (a-z)
+                -(a,b)=>(a-b)   positive value  - swap  / Negative value  - keep 
+Loop the array  - for()       - condition based
+                -(for  in)    - return index value
+                -(for  of)    - return the value
+
+
+
+"palywright"   -  ywrig                         - slice(start,end)
+[23,"js", 45, true,"python"]  - "js", 45, true  - slice(start,end)
+
+ASIIC   -  
+A-Z    - 65 - 91
+a-z    - 97 - 122
+
+test

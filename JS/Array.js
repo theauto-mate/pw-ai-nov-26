@@ -147,11 +147,34 @@
 
 // ----------------------------------------------
 //for loop using in    - index return
-let a=[23,45,"js",true,56.78];
+// let a=[23,45,"js",true,56.78];
 
-for(let x in a){
+// for(let x in a){
 
-    console.log(`x value is : ${x} - actual value : ${a[x]}`);
-}
+//     console.log(`x value is : ${x} - actual value : ${a[x]}`);
+// }
 
 // a[x]
+
+// -------------------------------------------
+// object  - {key:value}
+
+// let detail={
+//     name:"arun",
+//     age:25,
+//     coures:"playwright"
+// }
+// delete detail.coures;
+// // detail.name="Jai";
+// // detail.contact=9876543;
+// console.log(detail);
+// console.log(detail.age);
+// console.log(detail["age"]);
+
+// for(let x in detail){
+//     // console.log(x);
+//     // console.log(detail[x]);
+//     console.log(`${x}   - values  ${detail[x]}`);
+// }
+
+
