@@ -264,5 +264,152 @@ Loop the array  - for()       - condition based
 ASIIC   -  
 A-Z    - 65 - 91
 a-z    - 97 - 122
+----------------------------------------------------------------------------
+Object   -  {key , value}
 
-test
+a={
+  name:"jai",
+  age:23,
+  city:"chennai"
+}
+
+a.contact=987655432;
+
+console.log(a.name);  //jai
+console.log(a["name"]);  //jai
+
+(for in)   -  index is a key;
+
+-------------------------------------------------------------------------------
+Functions-
+Types Of Functions
+
+Named Functions
+--------------
+
+function  fName(){
+  //block
+} 
+
+fName();
+
+Annonymous function
+-------------------
+let a=function (){
+  //block
+}
+
+a();
+
+Arrow Function
+-------------
+let a=()=>{
+  //block
+}
+
+a();
+
+----------------------------------
+parameter
+----------
+
+Named Functions
+--------------
+
+function  fName(x){
+  //block
+} 
+
+fName(23);
+
+Annonymous function
+-------------------
+let a=function (x){
+  //block
+}
+
+a(23);
+
+Arrow Function
+-------------
+let a=(x)=>{
+  //block
+}
+
+a(23);
+
+-----------------------------------------
+return - to get the output from function
+
+let detail=(a)=> a; 
+
+
+console.log(detail(23));
+
+let x=detail(23);
+console.log(x);
+
+
+function fName(personName){
+   return personName;
+}
+
+console.log(fName("jai"));
+
+let x= fName("Arun");
+console.log(x);
+
+-------------------------------------------------------
+callback Function:
+------------------
+
+function a(resukt){
+  c.l("")
+}
+
+function b(x,y,z){
+      add=x+y;
+      z(add)
+
+}
+
+b(2,3,a)
+
+---------------------------------------
+function test(title,callback){
+  console.log(title);
+  callback();
+
+}
+
+test("demo",function(){
+  console.log("Annonymous Function");
+});
+
+----------------------------------------
+
+function test(title,callback){
+  console.log(title);
+  callback();
+
+}
+
+# let callback=()=>{---}
+# callback()
+
+test("demo",()=>{
+  console.log("Arrow Function");
+});
+----------------------------------------
+//in pw
+
+test("meaning full name",()=>{
+  -------
+})
+-------------------------------------------
+Javascript  -  Dynamicall typed language
+Typescript  - Statically  typed language
+
+let a= true
+
+let a:number=

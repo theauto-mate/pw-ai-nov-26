@@ -117,22 +117,22 @@
 
 // -------------------------------------------------
 // Second largest in array
-let arr=[2,55,23,45,12];     //  lar=2345  sec=45
-let largest=arr[0];
-let secondLargest=0;
+// let arr=[2,55,23,45,12];     //  lar=2345  sec=45
+// let largest=arr[0];
+// let secondLargest=0;
 
-for(let i=1 ; i<arr.length ;i++){
+// for(let i=1 ; i<arr.length ;i++){
 
-  if(arr[i]>largest){
-    secondLargest=largest;
-    largest=arr[i];
-  }
-  else if(arr[i]>secondLargest && arr[i]!==largest){
-    secondLargest=arr[i];
-  }
-}
-console.log("First Laregst value in array :" +largest);
-console.log("Second Laregst value  in array:" +secondLargest);
+//   if(arr[i]>largest){
+//     secondLargest=largest;
+//     largest=arr[i];
+//   }
+//   else if(arr[i]>secondLargest && arr[i]!==largest){
+//     secondLargest=arr[i];
+//   }
+// }
+// console.log("First Laregst value in array :" +largest);
+// console.log("Second Laregst value  in array:" +secondLargest);
 
 // i=1   1<3  t  arr[1]>lar   45>23   sec=23   lar=arr[i]   lar =45   i++ i=2
 // i=2   2<3  t  arr[2]>lar   12>45   12>23  && 23!==45                   i=3
@@ -160,3 +160,99 @@ console.log("Second Laregst value  in array:" +secondLargest);
 // i=2  2<=10 t    1  1+1  next=2   a=1 b=2      i=3
 // i=3  3<=10 t    1  1+2  next=3   a=2 b=3      i=4
 //i=4   4<=10 t    2  2+3  next=5   a=3 b=5      i=5
+
+// ------------------------------------------------------------------
+
+//local var
+//global var
+
+
+// function add(){
+//   //local variable
+//   let a=2;
+//   let b=3;
+//   console.log(a+b);
+// }
+
+// add();
+// console.log(a);
+
+// ------------------------------------------
+
+//gobal variable
+// let a=2;
+// let b=3;
+// function add(){
+//   console.log(a+b);
+// }
+// add();
+// console.log(a);
+
+// -----------------------------------------
+// Hoisting
+
+// var a;
+// console.log(a);
+// var a=10;
+
+// console.log(a);  //TDZ   //Cannot access 'a' before initialization  -referrence error
+// let a=20;
+// console.log(a);
+
+// console.log(a);     //Cannot access 'a' before initialization  -referrence error
+// const a=20;
+
+// a();
+// function a()
+// {
+//   console.log("hai");
+// }
+
+// ---------------------------------------------------
+//  
+let str="Hello";    // H-1 , e-1 ,l-2 ,o-1
+for(let i=0  ;i<str.length ;i++){
+  let count=1;
+
+  if(str[i]!==" "){
+
+    for(let j=i+1 ;j<str.length;j++){
+
+      if(str[i] === str[j]){
+        count++;
+        str=str.substring(0,j)+" "+str.substring(j+1);
+      }
+    }
+    console.log(str[i]+ " = "+count);
+  }
+}
+
+// i=0  0<5 t count=1  H!==" " -> t  
+
+// j=1 , 1<5 -> t  H===e  ->F   j++  j=2
+// j=2 , 2<5 -> t  H===l  ->F        j=3
+// j=3  , 3<5 ->t  H===l  ->F        j=4
+// j=4  , 4<5  ->t H===o  ->F        j=5
+// j=5  ,5<5  ->F   X
+
+// H  = 1
+
+// i=1  1<5 -> t  count =1  e!==" "  ->t
+
+// j=2 , 2<5  ->t   e===l  ->F   j++  j=3
+// j=3    3<5  ->t  e===l  ->F        j=4
+// j=4    4<5   ->t e===0  ->F        j=5
+
+// e = 1
+
+//i=2  2<5 -> t  count =1  l!==" "  ->t
+
+// j=3 3<5  ->t   l===l   ->t 
+// j=4 4<5   ->   l===o   ->F
+
+// count=2
+//  str=str.substring(0,j)+" "+str.substring(j+1);  3+1 =4
+// str=  hel o
+
+// l = 2
+
