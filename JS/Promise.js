@@ -72,7 +72,7 @@ async function getData(){
 
 //without await and async
 function getData(){
-    let data=fetchData();    
+    let data=fetchData();     
     console.log(data);
 }      //Promise { <pending> }    - exit
 

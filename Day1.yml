@@ -413,3 +413,70 @@ Typescript  - Statically  typed language
 let a= true
 
 let a:number=
+-------------------------------------------------------------
+Promise   - cond   -  resolve, reject
+then  (var)
+catch (var)
+
+await & async 
+
+Typescript   -   Statically typed language
+
+let a:number="dd"    -  x 
+
+----------------------------------------------------------------
+playwright   -  Testing - Automation tool
+
+web , api  
+
+selenium    -  60sec
+playwright  - fast - 60-70%   - 6-7 sec |  Autowaits |reports - trace viewer|AI - agents|codengen
+
+-------------------------------------------------------------------
+playwright installation
+
+PW  runs in  - browser engine  - chromium - [chrome] ,firefox - firefox, webkit - safari
+
+PW Basic terms
+-----------
+
+Browser     - chrome, edge  
+context     -  session/window 
+page        - tabs
+
+To run -  
+---------------------------------------------------------
+Locators
+--------
+
+
+html format
+<tagname    attributeName="attributevalue"   >  inner text (content)  </tagname>
+
+tagname - purple
+inner text  -black
+attributeName - brown
+attributevalue - "blue"
+
+
+ //locator
+// getByText
+    page.getByText("Create Account")
+// getByLabel
+    page.getByLabel("Full Name")
+//getByPlaceholder
+    page.getByPlaceholder("John Doe")
+//getByAltText
+    page.getByAltText("ShopSuite logo");
+// getByTitle
+    page.getByTitle("redBus");
+
+//getByTestId   - Is our first preference
+    page.getByTestId("todo-title");  //data-testid
+
+//getByRole     - Is our second preference
+    page.getByRole("textbox",{name:"Full Name"});
+
+
+# css   -   tagname[attr='value']  
+page.locator("css")

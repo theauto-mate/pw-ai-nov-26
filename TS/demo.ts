@@ -64,6 +64,7 @@
 
 //object
 
+
 // let detail:{name:string,age:number,city:string}={
 //     name:"jai",
 //     age:23,
@@ -81,7 +82,7 @@
 
 // let result:unknown=12
 
-// if(typeof(result)==="string"){
+// if(typeof(result)==="string"){     // number === "string"
 // console.log(result.toUpperCase());
 // }
 
@@ -122,7 +123,7 @@
 //     fail="FAILED",
 //     skip="SKIPPED"
 // }
-// console.log(exectionResult.pass);
+// console.log(exectionResult.skip);
 
 // ---------------------------------------------------------------
 // type alias
@@ -174,10 +175,20 @@
 // --------------------------------------------------------
 // Optional parameter    -->  ?
 
-function detail(name:string,id?:number){
-    console.log(`${name}  - ${id}`);
-}
+// function detail(name:string,id?:number){
+//     console.log(`${name}  - ${id}`);
+// }
 
-detail("jj",123);
-detail("aa");
+// detail("jj",123);
+// detail("aa");
 
+// ------------------------------------------------------------
+//  Default value of a parameter
+
+// function detail(name:string, id:number, school:string="KHSS"){
+//     console.log(`${name}  -  ${id}  -  ${school}`);
+// }
+
+// detail("aa",121);
+// detail("ss",122);
+// detail("jj",123,"AHSS");
