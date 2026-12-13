@@ -6,9 +6,9 @@ test("Login",async()=>{
     const context=await browser.newContext();
     const page=await context.newPage();
 
-    await page.goto("https://retail.theauto-mate.com/auth/login");
+    await page.goto("https://apps.theauto-mate.com/retail/auth/login");
 
-    await page.getByRole("textbox",{name:"Email"}).fill("user@shop.com");
+    await page.getByRole("textbox",{name:"username"}).fill("user@shop.com");
     await page.getByPlaceholder("••••••••").fill("12345678");
     // await page.getByRole("button",{name:"Login"}).click();
 
@@ -16,3 +16,4 @@ test("Login",async()=>{
 
      await page.pause();
 })
+

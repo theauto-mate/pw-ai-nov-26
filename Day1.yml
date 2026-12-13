@@ -480,3 +480,69 @@ attributevalue - "blue"
 
 # css   -   tagname[attr='value']  
 page.locator("css")
+
+# -------------------------------------------------------------------
+
+Default value as a parameter -   
+
+function add(a:number=20){
+
+}
+add(12);
+add()
+
+# ------------------------------------------------------------
+PW installation  - palywright.dev   
+    - pw directory
+
+browser     -  chromium,firefox,webkit
+context     -  new session
+page        -  new tabs
+
+pw file extension  - filename.spec.ts  - npx playwright test filename --project=chromium 
+            -frst checks the tests folder
+
+{headlesss:false}   - headed  - able to see unshift
+
+
+import test from "@playwright/test"
+
+test("meaningful name" , async()=>{
+
+browser
+context
+page
+
+})
+
+# -------------------------------------------------------
+
+DOM  - Document object model   - webpage  - html document
+RC  -> inspect
+
+<tagname   attributeName="attributevalue"   >   inner text (content)       </tagname>
+
+ locator
+ --------
+
+// getByText
+    page.getByText("Create Account")    -  inner text
+
+// getByLabel
+    page.getByLabel("Full Name")        - <label> inner text </label>  /  aria-label -attribute
+     
+//getByPlaceholder
+    page.getByPlaceholder("John Doe")   - placeholder - attribute
+
+//getByAltText
+    page.getByAltText("ShopSuite logo");  - alt - attribute
+
+// getByTitle
+    page.getByTitle("redBus");           - title  - attribute
+
+//getByTestId   - Is our first preference
+    page.getByTestId("todo-title");         //data-testid   - attribute
+
+//getByRole     - Is our second preference
+    page.getByRole("textbox",{name:"Full Name"});   // Accessibility  - Role:value  Name:value
+
