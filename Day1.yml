@@ -546,3 +546,64 @@ RC  -> inspect
 //getByRole     - Is our second preference
     page.getByRole("textbox",{name:"Full Name"});   // Accessibility  - Role:value  Name:value
 
+
+# ----------------------------------------------------------------------------
+
+--- css  --- xpath
+
+CSS    -  tagname[attr='value']
+
+CSS    -  tagname[attr^='starting value']   - starts with
+CSS    -  tagname[attr$='Ending value']     - ends with
+CSS    -  tagname[attr*='any value']        - includes
+
+//parent  to child
+ 
+ parent tagname[attr='value']>child tagname
+
+//following sibling
+sibling tagname[attr='value'] + following sibling tagname      [immediate sibling]
+sibling tagname[attr='value'] ~ following sibling tagname      [locates all following sibling]
+
+//ancestor to child
+ancestor tagname[attr='value'] > parent > child
+
+//CSS  cant go backward
+
+# Xpath
+
+  Absolute  -   /tagname[@attributeName='attributevalue']    - from root element
+  Relative  -   //tagname[@attributeName='attributevalue']   - Desired element
+
+-inner text
+
+     //tagname[text()='value'] 
+     //tagname[starts-with(text(),'start value')]     - starting value
+      //tagname[contains(text(),'any value')]         - any value
+
+
+-Backward/ forward
+
+      - parent to child
+              //parent tagname[@attr='value']/child tagname
+      
+      - child to parent
+              //child  tagname[@attr='value']/parent:: parent tagname
+
+      - following sibling
+             //sibling tagname[@attr='value']/following-sibling::tagname[index]
+
+      -preceding sibling
+            //sibling tagname[@attr='value']/preceding-sibling::tagname[index]
+       
+      -ancestor
+         //child tagname[@attr='value']/ancestor::tagname[index]
+
+         //child tagname[@attr='value']/ancestor::*     //all ancestor
+      
+       - following
+         tagname[@attr='value']/following::       //all following
+
+
+# automate  -  delete lead  -  xpath
+//p[text()='Try']/ancestor::td/following-sibling::td/button[text()='Delete']

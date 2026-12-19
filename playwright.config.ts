@@ -12,11 +12,8 @@ import { defineConfig, devices } from '@playwright/test';
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-
-
- 
-    
-
+  timeout:20000,
+  expect:{timeout:10000},
 
   testDir: './tests',
   /* Run tests in files in parallel */
@@ -54,6 +51,13 @@ export default defineConfig({
     {
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
+    },
+
+    {
+      name: 'chrome',
+      use: { channel:"chrome",
+        viewport:{height:500,width:500}
+       },
     },
 
     /* Test against mobile viewports. */
